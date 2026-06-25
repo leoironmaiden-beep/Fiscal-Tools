@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://consultardanfe.com",
+    "name": "Consulta DANFE/ NFe - Nota Fiscal Eletrônica: Gerador de DANFE",
+    "snippet": "Imprima Sua Nota Fiscal. Agora ficou bem mais fácil gerar seu DANFE de forma Rápida e Segura. Chave de Acesso. Rápido. Método recomendado. Upload XML.",
+    "host_name": "consultardanfe.com",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://consultadanfe.com/api",
+    "name": "API gratuita para gerar DANFE e consultar NF-e",
+    "snippet": "API REST gratuita para consultar NF-e pela chave e gerar DANFE/DACTE em PDF a partir do XML. Sem cadastro, sem chave de API.",
+    "host_name": "consultadanfe.com",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.nfe.fazenda.gov.br/portal/consultaRecaptcha.aspx?tipoConsulta=resumo&tipoConteudo=7PhJ+gAVw2g=",
+    "name": "Consultar NF-e - Portal da Nota Fiscal Eletrônica",
+    "snippet": "Chave de Acesso: deve ser informado o número de 44 dígitos presentes no DANFE (Documento Auxiliar de Nota Fiscal Eletrônica). · Código impresso ao lado: digite ...",
+    "host_name": "www.nfe.fazenda.gov.br",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://apicenter.estaleiro.serpro.gov.br/documentacao/consulta-nfe/pt/informacoes_push",
+    "name": "Informações sobre o Push NF-e - API CONSULTA NFe - Serpro",
+    "snippet": "Uma notificação PUSH da API NF-e é uma requisição POST na URL que foi cadastrada através do endpoint POST /v1​/nfe​/push​/clientes. Na ocorrência de um dos ...",
+    "host_name": "apicenter.estaleiro.serpro.gov.br",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://consultadanfe.com",
+    "name": "Consulta Danfe",
+    "snippet": "ConsultaDanfe: gere o DANFE em PDF online e grátis. Consulte NF-e, CT-e e MDF-e pela chave de acesso ou XML, direto da SEFAZ, sem cadastro.",
+    "host_name": "consultadanfe.com",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.gov.br/pt-br/servicos/obter-solucao-de-consulta-de-dados-de-nota-fiscal-eletronica-nfe",
+    "name": "Obter solução digital de consulta de dados de Nota Fiscal Eletrônica",
+    "snippet": "Para realizar a consulta, é necessário o envio do número da Nota Fiscal Eletrônica (NFe) para que a API retorne as informações dos dados que consta na ...",
+    "host_name": "www.gov.br",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=3w0Ed3zDs84",
+    "name": "Consulta de NFe e CTe via API | Passo a Passo | NS Tecnologia",
+    "snippet": "Passso a passo para consultar/buscar os XMLs das notas emitidas contra o seu CNPJ. Veja como fazer isso e como a NS pode solucionar isso de ...",
+    "host_name": "www.youtube.com",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://danferapida.com.br",
+    "name": "Danfe Rapida - Gerar DANFE/DACTE Online - Consulta NF-e e CT-e",
+    "snippet": "Plataforma brasileira para consulta, geração e gestão de DANFE, NF-e, CT-e e DACTE — sem certificado digital, com API REST e suporte para empresas. Siga o Danfe ...",
+    "host_name": "danferapida.com.br",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://nfe.io/docs/desenvolvedores/rest-api/consulta-de-nota-fiscal-v2",
+    "name": "Consulta de Nota Fiscal (V2) | NFE.io : Documentação",
+    "snippet": "Nossa API oferece uma maneira rápida e eficiente de acessar informações detalhadas sobre NF-e, incluindo status, detalhes do emissor, valores e itens, ...",
+    "host_name": "nfe.io",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://chromewebstore.google.com/detail/consulta-danfe/gapoeffopbliobimmlplmmkcniljobch",
+    "name": "Consulta DANFE - Chrome Web Store",
+    "snippet": "Extensao para consultas de DANFE, NFe. Extensão Consulta Danfe, foi feita para você buscar seu Danfe online de forma mais simples e rápida.",
+    "host_name": "chromewebstore.google.com",
+    "rank": 9,
+    "date": "",
+    "favicon": ""
+  }
+]

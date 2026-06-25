@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://consultadanfe.com/api",
+    "name": "API gratuita para gerar DANFE e consultar NF-e",
+    "snippet": "API REST gratuita para consultar NF-e pela chave e gerar DANFE/DACTE em PDF a partir do XML. Sem cadastro, sem chave de API.",
+    "host_name": "consultadanfe.com",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.reddit.com/r/softwarearchitecture/comments/11kz22e/when_should_we_use_post_over_get_method_to",
+    "name": "When should we use POST over GET method to retrieve data from",
+    "snippet": "You only fallback to POST when your API requires complex querying capabilities that wouldn't be practical with URL query parameters.",
+    "host_name": "www.reddit.com",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://stackoverflow.com/questions/19637459/rest-api-using-post-instead-of-get",
+    "name": "REST API using POST instead of GET - Stack Overflow",
+    "snippet": "Generally in POST method you need to send the content in body with specified format which is described in content-type header for ex.",
+    "host_name": "stackoverflow.com",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://docs.newrelic.com/docs/workflow-automation/workflow-examples/basic-patterns/http-get-post",
+    "name": "HTTP GET and POST | New Relic Documentation",
+    "snippet": "Use HTTP GET to fetch data and HTTP POST to send data to external systems in workflows.",
+    "host_name": "docs.newrelic.com",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=WK1poTLbG5o",
+    "name": "How to GET data from an API using POWER QUERY in Power BI",
+    "snippet": "In this video, I show how easy it is to get data from an API using power query in power BI, although this will work with power query in ...",
+    "host_name": "www.youtube.com",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://softwareengineering.stackexchange.com/questions/405345/api-endpoint-post-vs-get",
+    "name": "API endpoint POST vs GET - Software Engineering Stack Exchange",
+    "snippet": "We have an endpoint which we all agree should be a GET, because all it's doing is calling a stored proc and returning a set of data.",
+    "host_name": "softwareengineering.stackexchange.com",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://apicenter.estaleiro.serpro.gov.br/documentacao/consulta-nfe/pt/informacoes_push",
+    "name": "Informações sobre o Push NF-e - API CONSULTA NFe - Serpro",
+    "snippet": "Uma notificação PUSH da API NF-e é uma requisição POST na URL que foi cadastrada através do endpoint POST /v1​/nfe​/push​/clientes. Na ocorrência de um dos ...",
+    "host_name": "apicenter.estaleiro.serpro.gov.br",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://discuss.jsonapi.org/t/using-post-instead-of-get-for-retrieving-a-resource/2399",
+    "name": "Using POST instead of GET for retrieving a resource - JSON API",
+    "snippet": "Using POST instead of GET would prevent the client from having to worry about encoding values and data size, since data would be sent in the body, rather than ...",
+    "host_name": "discuss.jsonapi.org",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://support.safe.com/hc/en-us/articles/36098985324685-Creating-a-POST-Endpoint-in-a-Data-Virtualization-API",
+    "name": "Creating a POST Endpoint in a Data Virtualization API",
+    "snippet": "POST endpoints allow external users or applications to send data to a service, enabling processes like updates, notifications, or ...",
+    "host_name": "support.safe.com",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://dev.nuvemfiscal.com.br/docs/api",
+    "name": "API Nuvem Fiscal",
+    "snippet": "Utilize esse endpoint para obter o XML do conhecimento enviado para a SEFAZ, complementado com a informação do protocolo de autorização de uso (TAG raiz cteProc ) ...",
+    "host_name": "dev.nuvemfiscal.com.br",
+    "rank": 9,
+    "date": "",
+    "favicon": ""
+  }
+]

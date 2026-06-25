@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://www.gov.br/pt-br/servicos/obter-solucao-de-consulta-de-dados-de-nota-fiscal-eletronica-nfe",
+    "name": "Obter solução digital de consulta de dados de Nota Fiscal Eletrônica",
+    "snippet": "Para realizar a consulta, é necessário o envio do número da Nota Fiscal Eletrônica (NFe) para que a API retorne as informações dos dados que consta na ...",
+    "host_name": "www.gov.br",
+    "rank": 0,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.reddit.com/r/brdev/comments/1pt8b7x/preciso_de_apis_de_consultas_nfe",
+    "name": "Preciso de APIs de consultas NFe. : r/brdev - Reddit",
+    "snippet": "Gostaríamos de fornecer em nosso app um scaner para ler o código de barras da nota fiscal, e precisamos de uma API para consultar e retornar os ...",
+    "host_name": "www.reddit.com",
+    "rank": 1,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://centraldeajuda.serpro.gov.br/duvidas/pt/documentacoes/doc_consultanfe",
+    "name": "API CONSULTA NFe - Central de Ajuda - Serpro",
+    "snippet": "Para consulta a uma Nota Fiscal Eletrônica, o interessado envia o número da NFe e a API retorna os dados que constam nessa NFe. É possível também o cadastro, ...",
+    "host_name": "centraldeajuda.serpro.gov.br",
+    "rank": 2,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://consultadanfe.com",
+    "name": "ConsultaDanfe: Gerar DANFE Online Grátis pela Chave de Acesso",
+    "snippet": "ConsultaDanfe: gere o DANFE em PDF online e grátis. Consulte NF-e, CT-e e MDF-e pela chave de acesso ou XML, direto da SEFAZ, sem cadastro.",
+    "host_name": "consultadanfe.com",
+    "rank": 3,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://meudanfe.com.br/api",
+    "name": "Integre seu sistema com a API do Meu Danfe",
+    "snippet": "Com documentação clara, é muito simples integrar nossa API ao seu sistema, permitindo que você Gerar Danfe/Dacte e converter XML sem dificuldades. Conversão em ...",
+    "host_name": "meudanfe.com.br",
+    "rank": 4,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=3w0Ed3zDs84",
+    "name": "Consulta de NFe e CTe via API | Passo a Passo | NS Tecnologia",
+    "snippet": "Passso a passo para consultar/buscar os XMLs das notas emitidas contra o seu CNPJ. Veja como fazer isso e como a NS pode solucionar isso de ...",
+    "host_name": "www.youtube.com",
+    "rank": 5,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://nfe.io/consulta-nota-fiscal",
+    "name": "API de consulta de nota fiscal direto da Sefaz e Receita Federal",
+    "snippet": "Com esse serviço você pode consultar qualquer nota fiscal emitida em ambiente nacional para qualquer destinatário, sem a necessidade de um certificado digital ...",
+    "host_name": "nfe.io",
+    "rank": 6,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://consultardanfe.com",
+    "name": "Consulta DANFE/ NFe - Nota Fiscal Eletrônica: Gerador de DANFE",
+    "snippet": "Com o Consultar DANFE, você pode consultar e emitir a representação gráfica da Nota Fiscal Eletrônica (NFe) de forma online, segura e acessível.",
+    "host_name": "consultardanfe.com",
+    "rank": 7,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://infosimples.com/consultas/sefaz-nfe",
+    "name": "API de consulta: SEFAZ / NFE (Unificada) - Infosimples",
+    "snippet": "Esta API consulta dados da Nota Fiscal Eletrônica em um ou mais portais, entre eles SVRS, SEFAZ e Receita Federal, com o objetivo de trazer dados completos ...",
+    "host_name": "infosimples.com",
+    "rank": 8,
+    "date": "",
+    "favicon": ""
+  },
+  {
+    "url": "https://espiaonfe.com.br/api-consultar-baixar-xml-notas-fiscais",
+    "name": "API para consultar e baixar XML de Notas Fiscais | Espião NF-e",
+    "snippet": "Com a nossa API para consultar e baixar XML de nota fiscal, você acessa documentos por CNPJ, chave de acesso ou filtros avançados, faz download ...",
+    "host_name": "espiaonfe.com.br",
+    "rank": 9,
+    "date": "",
+    "favicon": ""
+  }
+]

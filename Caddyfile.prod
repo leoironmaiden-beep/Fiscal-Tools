@@ -1,0 +1,7 @@
+# Caddyfile de produção para rodar o Fiscal Tocmix atrás de HTTPS automático.
+# Defina DOMAIN no ambiente, ou substitua {$DOMAIN} pelo domínio real.
+
+{$DOMAIN} {
+  encode gzip zstd
+  reverse_proxy 127.0.0.1:3000
+}
